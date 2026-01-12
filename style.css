@@ -1,0 +1,122 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: #eee;
+}
+
+h1, h2{
+    margin: 20px 0;
+    text-align: center;
+}
+
+#burgerForm{
+    width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #333;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label{
+    margin-right: auto;
+}
+input{
+    padding: 10px;
+    width: 100%;
+    margin: 10px;
+    margin-bottom: 40px;
+    border-radius: 5px;
+    border: 0;
+}
+
+
+button{
+    border-radius: 5px;
+    background-color: peru;
+    font-weight: bold;
+    border: 0;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    padding: 10px 20px;
+}
+button:hover{
+    background-color: orange;
+    opacity: .8;
+}
+
+#burgerList{
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #222;
+    border-radius: 10px;
+    list-style: 0;
+}
+
+#burgerList li{
+    padding: 10px;
+    border-bottom: 1px solid #444;
+    display: flex;
+    justify-content: space-between;
+}
+
+.errorMessage{
+    color: red;
+    font-weight: bold;
+    margin: 20px;
+    margin-bottom: -10px;
+}
+
+.alert{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -150px);
+    top: 50px;
+    z-index: 5;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+}
+
+.alert-success{
+    color: green;
+    border-color: green;
+    background-color: palegreen;
+}
+.alert-error{
+    color: red;
+    border-color: red;
+    background-color: mistyrose;
+}
+
+.alert-info{
+    color: blue;
+    border-color: blue;
+    background-color: paleturquoise;
+}
+
+.alert-active{
+    animation: fade 4s ease-in-out;
+}
+@keyframes fade{
+    20%{
+        transform: translate(-50%, 0);
+    }
+    80%{
+        transform: translate(-50%, 0);
+    }
+    100%{
+        transform: translate(-50%, -150px);
+    }
+}

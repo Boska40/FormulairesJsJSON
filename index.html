@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Js Form</title>
+</head>
+<body>
+    <h1>Formulaires en JavaScript</h1>
+    <h2>Récupération des données</h2>
+    
+
+    <div class="alert alert-success">
+
+    </div>
+    <form action="" id="burgerForm" novalidate> <!-- novalidate Permet de dire au HTML de ne pas gérer la validation du formulaire-->
+        <label for="burgerName">Nom du burger :</label>
+        <input type="text" name="burgerName" id="burgerName" autofocus>
+        <label for="burgerPrice">Prix du burger :</label>
+        <input type="number" name="burgerPrice" id="burgerPrice" step="0.01">
+        <button type="submit" class="btnValidation">Ajouter</button>
+        <p class="errorMessage"></p>
+    </form>
+    <ul id="burgerList">
+
+    </ul>
+
+    <script src="/app.js" type="module"></script>
+</body>
+</html>
